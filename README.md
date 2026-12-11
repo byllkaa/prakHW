@@ -1,7 +1,5 @@
 # DSL to YAML — домашняя работа, вариант 26
 
-CLI читает из stdin числа формата `\d*\.\d+` и выводит YAML-последовательность в stdout. Разбор выполняет Lark (LALR).
+CLI на Python читает из stdin и выводит YAML в stdout. Синтаксический разбор выполняется специализированной библиотекой Lark (LALR).
 
-## Запуск
-
-Установите зависимости `python -m pip install -r requirements.txt`, затем `python src/homework_v26.py < input.dsl`.
+На этапе 2 добавлены вложенные массивы: `{ значение. значение. }`. Пример: `python src/homework_v26.py < input.dsl`. Установите `lark` по `requirements.txt`.
